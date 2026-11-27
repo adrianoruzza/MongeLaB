@@ -1,0 +1,47 @@
+# Dipendenze e build
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Variabili d'ambiente e segreti locali (NON rimuovere queste righe)
+.env
+.env.*
+!.env.example
+*.local
+
+# Certificati, chiavi private e credenziali
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.jks
+credentials.json
+service-account*.json
+
+# File di piattaforma di sviluppo esterna (non necessari su GitHub)
+metadata.json
+.aistudio/
+
+# Log e file temporanei
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+tmp/
+temp/
+
+# File di sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File di progetto esportati dall'utente in test locali
+*.mongelab
